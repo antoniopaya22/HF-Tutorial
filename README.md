@@ -1,4 +1,8 @@
 # HF-Tutorial
+
+> [!WARNING]
+> **Proyecto archivado, sin mantenimiento desde 2022.** Sus dependencias tienen vulnerabilidades conocidas: no lo uses en producción. Se conserva como referencia.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/d2836631eeda4502bea5a502cc1f851a)](https://www.codacy.com/app/antonioalfa22/HF-Tutorial?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=antonioalfa22/HF-Tutorial&amp;utm_campaign=Badge_Grade)
 
